@@ -1,51 +1,62 @@
-# 👋 Hi, I am Akash Agrawal
+# Akash Agrawal
 
-**MS in Computer Science**, Arizona State University — *Graduating December 2025*  
-AI Engineer | Software Developer | Forward Deployed Engineer  
+**Software Engineer - AI** in Mesa, Arizona
 
-### About Me
-I design and develop **AI-driven systems** that automate human-intensive workflows and integrate seamlessly into software engineering pipelines through **APIs, cloud infrastructure, and intelligent automation**.  
-My focus is on building scalable, data-driven solutions that deliver measurable results.
+I build AI products and backend systems that solve real problems for real people. I start with the person who has the problem, then work backward to the smallest reliable system that fixes it.
 
-### Key Achievements
-- ⚙️ **99% faster** geotechnical analysis at ASU via full ML lifecycle on AWS  
-- 💰 **20% reduction** in infrastructure costs at LTIMindtree through scalable ETL pipelines  
-- 🕒 **1000+ hours saved yearly** by building internal workflow automation  
-- 🧠 **Top 2% (239 / 10,000)** in ICPC 2019  
+You can run my work, not just read about it: **[akashagrawal.dev](https://akashagrawal.dev)**
 
-### Recent Project — NL2SQL AI Agent
-Developed an AI agent that slashed data retrieval time from **3 days to <1 hour** for business teams by building a natural language wrapper to their database.  
-**Tech:** `Python` · `RAG` · `LangChain` · `LangGraph` · `VectorDB` · `SQLite`  
+## What I am building right now
 
-### Languages and Tools
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="38" height="38" alt="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="38" height="38" alt="Java"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="38" height="38" alt="C++"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" width="38" height="38" alt="AWS"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="38" height="38" alt="Docker"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" width="38" height="38" alt="Kubernetes"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="38" height="38" alt="React"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="38" height="38" alt="Node.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="38" height="38" alt="FastAPI"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="38" height="38" alt="TensorFlow"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="38" height="38" alt="PyTorch"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="38" height="38" alt="MongoDB"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="38" height="38" alt="PostgreSQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="38" height="38" alt="Oracle DB"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="38" height="38" alt="SQLite"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="38" height="38" alt="Git"/>
-  <img src="https://skillicons.dev/icons?i=langchain" width="38" height="38" alt="LangChain"/>
-</p>
+**Regalia Pass On**  
+Graduation regalia costs a lot, gets worn once, then sits in a closet while the next class buys new. I am building a marketplace so students can pass theirs on. Launching soon.
 
-### Currently Exploring
-- **Model Context Protocol (MCP):** designing frameworks for multi-model collaboration  
-- **Agentic AI Workflows:** building API-driven agents for adaptive automation  
-- **Cloud AI Pipelines:** developing scalable, cost-efficient inference systems on AWS and LangChain  
+**[ReFocus.AI](https://github.com/sky021/FocusWhisper)**  
+Most focus apps just block distractions. They never help you notice you drifted or get back on track. I built the prototype in a 24-hour hackathon, believed in the idea, and I am rebuilding it for a public launch. [See the hackathon project](https://devpost.com/software/refocus-ai).
 
-### Connect With Me
-If you want to chat about software engineering, AI, or hiking trails in Arizona, feel free to connect with me on:\
+## Where I have worked
+
+**NewsGenie** · Software Engineer - AI · Feb 2026 to now  
+Publishers were losing articles to scrapers faster than they could respond. I built a service that encrypts content per reader and per article, and cuts off access in under a second across separate services. It blocks 7 categories of bots. I also built an agentic LangChain pipeline that removed over 1,000 hours of manual editorial work a year.
+
+**Arizona State University** · AI Engineer · Aug 2024 to Jul 2025  
+Researchers were tracking soil particles by hand, about 40 hours per experiment. I replaced that with a serverless pipeline on AWS Lambda and a tracker built on YOLOv8 and FairMOT. A cycle now takes 2 hours, holds identity on 3,500+ particles at 0.82 mAP, and stayed up 99.9% of the time.
+
+**LTIMindtree, for CITI Bank** · Software Engineer · Jan 2023 to Nov 2023  
+Engineers changed financial system configuration by hand, which is slow and leaves no audit trail. I built Node.js and Angular middleware with single sign-on, role-based access, and full audit logging, and made data processing 35% faster.
+
+**LTIMindtree, for Avery Dennison** · Software Engineer - Data · Aug 2021 to Dec 2022  
+The same customer existed many times over across regional systems, so no report could be trusted. I built an Informatica pipeline that consolidated 10 million records into 2.5 million golden records, improved data governance 4x, and made the legacy pipeline 30% more efficient.
+
+## What I work with
+
+| Area | Tools |
+| --- | --- |
+| Languages | Python, TypeScript, JavaScript, Java, SQL, C++, Bash |
+| AI and ML | LangChain, LangGraph, RAG, multi-LLM orchestration, PyTorch, HuggingFace, OpenCV, RAGAS |
+| Backend | FastAPI, Node.js, Next.js, React, REST, GraphQL, Spring Boot |
+| Cloud and infra | AWS Lambda, S3, KMS, CloudWatch, Docker, Kubernetes, Terraform, Jenkins |
+| Data | PostgreSQL, Oracle, MongoDB, Redis, ChromaDB, Informatica ETL |
+
+## Things I have built in the open
+
+- **[LambdaLens](https://github.com/sky021/LambdaLens)** analyzes video on AWS Lambda and cut its own cloud bill in half.
+- **[Portfolio](https://github.com/sky021/Portfolio)** runs a SQL engine I wrote from scratch, plus real encryption, in your browser.
+- **[TrendScout AI](https://github.com/sky021/TrendScout_AI)** and **[AI Agent Chatbot](https://github.com/sky021/AI-Agent-Chatbot)** are where I test agent ideas.
+- **[NeetCode submissions](https://github.com/sky021/neetcode-submissions)** keeps my problem solving sharp. My ICPC team placed 239th of 10,000 in 2019.
+
+## Where I want to contribute
+
+I am looking for teams building AI products that people depend on daily. I am most useful when a product needs someone who can own it end to end: talk to users, design the system, ship it, then measure whether it actually helped.
+
+I care about the unglamorous parts. Retries that recover, keys that stay protected, pipelines you can re-run, and numbers that hold up when someone checks them.
+
+## Say hello
+
+Happy to talk about AI systems, backend architecture, or what to hike in Arizona.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-akashagrawal.dev-0891b2)](https://akashagrawal.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://linkedin.com/in/akashagrawal021)
 [![Email](https://img.shields.io/badge/Email-grey?logo=gmail&logoColor=white)](mailto:agrawal.akash@asu.edu)
 
-*“Automating today for a smarter tomorrow.”*
+M.S. Computer Science, Arizona State University, December 2025
