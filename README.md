@@ -4,7 +4,7 @@
 
 I build AI products and backend systems that solve real problems for real people. I start with the person who has the problem, then work backward to the smallest reliable system that fixes it.
 
-You can run my work, not just read about it: **[akashagrawal.dev](https://akashagrawal.dev)**
+You can run my work, not just read about it: **[agrawalakash.com](https://agrawalakash.com)**
 
 ## What I am building right now
 
