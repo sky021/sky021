@@ -1,62 +1,54 @@
-# Akash Agrawal
+# Hi, I’m Akash Agrawal
 
-**Software Engineer - AI** in Mesa, Arizona
+**Software Engineer at NewsGenie** · Tempe, Arizona · Open to relocation
 
-I build AI products and backend systems that solve real problems for real people. I start with the person who has the problem, then work backward to the smallest reliable system that fixes it.
+[Portfolio](https://agrawalakash.com/) · [Resume (PDF)](https://agrawalakash.com/Akash_Agrawal.pdf) · [LinkedIn](https://linkedin.com/in/akashagrawal021) · [Email me](mailto:agrawalakash021@gmail.com)
 
-You can run my work, not just read about it: **[agrawalakash.com](https://agrawalakash.com)**
+I build AI tools and backend services for publishers. I like asking people which part of their work takes the longest. At Arizona State University, I built a video pipeline that cut 40 hours of research analysis to two.
 
-## What I am building right now
+## Regalia Pass On · Live product
 
-**Regalia Pass On**  
-Graduation regalia costs a lot, gets worn once, then sits in a closet while the next class buys new. I am building a marketplace so students can pass theirs on. Launching soon.
+Why buy a new graduation gown when someone from the last class has one sitting in a closet? I built and launched a marketplace where ASU students and alumni can buy, sell, or exchange regalia.
 
-**[ReFocus.AI](https://github.com/sky021/FocusWhisper)**  
-Most focus apps just block distractions. They never help you notice you drifted or get back on track. I built the prototype in a 24-hour hackathon, believed in the idea, and I am rebuilding it for a public launch. [See the hackathon project](https://devpost.com/software/refocus-ai).
+What if a buyer taps twice? PostgreSQL advisory locks help prevent duplicate requests. If the notification email fails, the buyer can retry it without submitting another request.
 
-## Where I have worked
+[Visit the marketplace](https://regaliapasson.com/) · [Read the engineering case study](https://agrawalakash.com/work/regalia-pass-on)
 
-**NewsGenie** · Software Engineer - AI · Feb 2026 to now  
-Publishers were losing articles to scrapers faster than they could respond. I built a service that encrypts content per reader and per article, and cuts off access in under a second across separate services. It blocks 7 categories of bots. I also built an agentic LangChain pipeline that removed over 1,000 hours of manual editorial work a year.
+## Try my work in your browser
 
-**Arizona State University** · AI Engineer · Aug 2024 to Jul 2025  
-Researchers were tracking soil particles by hand, about 40 hours per experiment. I replaced that with a serverless pipeline on AWS Lambda and a tracker built on YOLOv8 and FairMOT. A cycle now takes 2 hours, holds identity on 3,500+ particles at 0.82 mAP, and stayed up 99.9% of the time.
+- **[NL2SQL AI Agent](https://agrawalakash.com/work/nl2sql-agent)** — I helped consultants answer client questions in under an hour instead of three days. Try a scripted query repair or run your own SQL locally. [Project source](https://github.com/Omkarthipparthi/NL2SQL)
+- **[LambdaLens](https://agrawalakash.com/work/lambdalens)** — Simulate frame sampling. In the project, FFmpeg reduced the frames processed for facial recognition by about 90%. [Project source](https://github.com/sky021/LambdaLens)
+- **[Content protection](https://agrawalakash.com/work/content-protection)** — Revoke a simulated bot’s access to an encrypted article while a reader keeps reading.
+- **[Soil particle tracking](https://agrawalakash.com/work/particle-tracking)** — See how a simulated tracker follows particles when they briefly disappear.
 
-**LTIMindtree, for CITI Bank** · Software Engineer · Jan 2023 to Nov 2023  
-Engineers changed financial system configuration by hand, which is slow and leaves no audit trail. I built Node.js and Angular middleware with single sign-on, role-based access, and full audit logging, and made data processing 35% faster.
+[Explore the demo code](https://github.com/sky021/Portfolio) · [ReFocus.AI, a hackathon prototype](https://github.com/sky021/FocusWhisper)
 
-**LTIMindtree, for Avery Dennison** · Software Engineer - Data · Aug 2021 to Dec 2022  
-The same customer existed many times over across regional systems, so no report could be trusted. I built an Informatica pipeline that consolidated 10 million records into 2.5 million golden records, improved data governance 4x, and made the legacy pipeline 30% more efficient.
+## Where I’ve worked
 
-## What I work with
+**NewsGenie · Software Engineer**<br>
+February 2026 – Present
 
-| Area | Tools |
-| --- | --- |
-| Languages | Python, TypeScript, JavaScript, Java, SQL, C++, Bash |
-| AI and ML | LangChain, LangGraph, RAG, multi-LLM orchestration, PyTorch, HuggingFace, OpenCV, RAGAS |
-| Backend | FastAPI, Node.js, Next.js, React, REST, GraphQL, Spring Boot |
-| Cloud and infra | AWS Lambda, S3, KMS, CloudWatch, Docker, Kubernetes, Terraform, Jenkins |
-| Data | PostgreSQL, Oracle, MongoDB, Redis, ChromaDB, Informatica ETL |
+I built a review tool that helps editors flag regulatory risks before publication across six countries. My [course generation pipeline](https://agrawalakash.com/work/ai-course-generation) automated writing and narration for 34 AI-adoption courses, saving 1,000+ hours a year. In a separate test, my content protection service blocked 96 of 100 bots in under a second.
 
-## Things I have built in the open
+**Arizona State University · Graduate Research Assistant**<br>
+August 2024 – July 2025
 
-- **[LambdaLens](https://github.com/sky021/LambdaLens)** analyzes video on AWS Lambda and cut its own cloud bill in half.
-- **[Portfolio](https://github.com/sky021/Portfolio)** runs a SQL engine I wrote from scratch, plus real encryption, in your browser.
-- **[TrendScout AI](https://github.com/sky021/TrendScout_AI)** and **[AI Agent Chatbot](https://github.com/sky021/AI-Agent-Chatbot)** are where I test agent ideas.
-- **[NeetCode submissions](https://github.com/sky021/neetcode-submissions)** keeps my problem solving sharp. My ICPC team placed 239th of 10,000 in 2019.
+To help civil engineers study soil under vehicle loads, I built an AWS Lambda pipeline that detects 3,500+ particles per frame with YOLOv8 (0.82 mAP) and tracks them with FairMOT.
 
-## Where I want to contribute
+**LTIMindtree · Software Engineer**<br>
+August 2021 – November 2023
 
-I am looking for teams building AI products that people depend on daily. I am most useful when a product needs someone who can own it end to end: talk to users, design the system, ship it, then measure whether it actually helped.
+- **[Citi](https://agrawalakash.com/work/financial-middleware)** (Jan – Nov 2023) — I automated 75 configuration tasks with Spring Boot middleware, saving 300+ engineering hours per migration. PL/SQL and REST API improvements sped up financial data processing by 35%.
+- **[Avery Dennison](https://agrawalakash.com/work/master-data-pipeline)** (Aug 2021 – Dec 2022) — I consolidated 10 million customer records across 11 countries into 2.5 million unique profiles. Automating enrichment with Python and SQL cut processing time by 30%.
 
-I care about the unglamorous parts. Retries that recover, keys that stay protected, pipelines you can re-run, and numbers that hold up when someone checks them.
+## Tools I use
 
-## Say hello
+- **Backend and data** · Python, FastAPI, Java, Spring Boot, SQL, PostgreSQL, MongoDB, Neo4j
+- **Applied AI** · LangChain, ChromaDB, PyTorch, OpenCV
+- **Web and cloud** · TypeScript, React, AWS Lambda, S3, Docker, GitHub Actions
 
-Happy to talk about AI systems, backend architecture, or what to hike in Arizona.
+## A little more about me
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-akashagrawal.dev-0891b2)](https://akashagrawal.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://linkedin.com/in/akashagrawal021)
-[![Email](https://img.shields.io/badge/Email-grey?logo=gmail&logoColor=white)](mailto:agrawal.akash@asu.edu)
+I started my career in India and moved to Arizona for my M.S. in Computer Science at ASU, which I completed in December 2025. My team placed 239th internationally among 10,000 teams in ICPC 2019.
 
-M.S. Computer Science, Arizona State University, December 2025
+I’m looking for a team where I can work directly with users and take a product from idea to launch. [Get in touch](mailto:agrawalakash021@gmail.com) if you’d like to talk about applied AI, backend systems, or a good Arizona hike.
