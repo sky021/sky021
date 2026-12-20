@@ -6,7 +6,7 @@
 
 I build AI tools and backend services for publishers. I like asking people which part of their work takes the longest. At Arizona State University, I built a video pipeline that cut 40 hours of research analysis to two.
 
-## Regalia Pass On · Live product
+## [Regalia Pass On](https://regaliapasson.com/) · Live product
 
 Why buy a new graduation gown when someone from the last class has one sitting in a closet? I built and launched a marketplace where ASU students and alumni can buy, sell, or exchange regalia.
 
@@ -52,3 +52,5 @@ August 2021 – November 2023
 I started my career in India and moved to Arizona for my M.S. in Computer Science at ASU, which I completed in December 2025. My team placed 239th internationally among 10,000 teams in ICPC 2019.
 
 I’m looking for a team where I can work directly with users and take a product from idea to launch. [Get in touch](mailto:agrawalakash021@gmail.com) if you’d like to talk about applied AI, backend systems, or a good Arizona hike.
+
+[Portfolio · agrawalakash.com](https://agrawalakash.com/)
